@@ -1,0 +1,14 @@
+F:\GABI\Visual studio\Okazion\Okazion\bin\Debug\net9.0\Okazion.exe
+F:\GABI\Visual studio\Okazion\Okazion\bin\Debug\net9.0\Okazion.deps.json
+F:\GABI\Visual studio\Okazion\Okazion\bin\Debug\net9.0\Okazion.runtimeconfig.json
+F:\GABI\Visual studio\Okazion\Okazion\bin\Debug\net9.0\Okazion.dll
+F:\GABI\Visual studio\Okazion\Okazion\bin\Debug\net9.0\Okazion.pdb
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.GeneratedMSBuildEditorConfig.editorconfig
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.AssemblyInfoInputs.cache
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.AssemblyInfo.cs
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.csproj.CoreCompileInputs.cache
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.dll
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\refint\Okazion.dll
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.pdb
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\Okazion.genruntimeconfig.cache
+F:\GABI\Visual studio\Okazion\Okazion\obj\Debug\net9.0\ref\Okazion.dll
